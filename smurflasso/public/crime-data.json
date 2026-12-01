@@ -1,5 +1,41 @@
 [
   {
+    "reported": "11/30/2026",
+    "start": "11/28/2026 0:00",
+    "end": "11/28/2026 13:40",
+    "location": "Osprey",
+    "case_number": "617777",
+    "nature": "Extortion",
+    "disposition": "Open"
+  },
+  {
+    "reported": "11/30/2026",
+    "start": "11/28/2026 15:12",
+    "end": "11/28/2026 15:12",
+    "location": "495 Capitol",
+    "case_number": "617782",
+    "nature": "Hit and Run",
+    "disposition": "Open"
+  },
+  {
+    "reported": "11/30/2026",
+    "start": "11/27/2026 23:00",
+    "end": "11/28/2026 0:01",
+    "location": "Capitol/Main",
+    "case_number": "617847",
+    "nature": "Battery",
+    "disposition": "Open"
+  },
+  {
+    "reported": "11/25/2026",
+    "start": "11/25/2026 23:13",
+    "end": "11/26/2026 0:01",
+    "location": "Osprey apts.",
+    "case_number": "N/A",
+    "nature": "Alcohol violation, Alcohol violation",
+    "disposition": "Open"
+  },
+  {
     "reported": "11/23/2026",
     "start": "11/4/2026 17:30",
     "end": "11/4/2026 17:30",
@@ -1176,7 +1212,7 @@
     "location": "Syringa",
     "case_number": "614964",
     "nature": "Malicious Harassment",
-    "disposition": "Open"
+    "disposition": "Closed by Referral"
   },
   {
     "reported": "10/12/2026",
@@ -1185,7 +1221,7 @@
     "location": "Syringa",
     "case_number": "615014",
     "nature": "Harassment",
-    "disposition": "Open"
+    "disposition": "Inactive"
   },
   {
     "reported": "10/11/2026",
@@ -1207,21 +1243,21 @@
   },
   {
     "reported": "10/9/2026",
-    "start": "10/3/2026 12:00",
-    "end": "10/4/2026 0:00",
-    "location": "Dona Larsen Park",
-    "case_number": "614982",
-    "nature": "Malicious Harassment",
-    "disposition": "Open"
-  },
-  {
-    "reported": "10/9/2026",
     "start": "10/9/2026 0:00",
     "end": "10/9/2026 12:56",
     "location": "Syringa Hall bike rack",
     "case_number": "N/A",
     "nature": "Theft E-Scooter",
     "disposition": "Closed"
+  },
+  {
+    "reported": "10/9/2026",
+    "start": "10/3/2026 12:00",
+    "end": "10/4/2026 0:00",
+    "location": "Dona Larsen Park",
+    "case_number": "614982",
+    "nature": "Malicious Harassment",
+    "disposition": "Inactive"
   },
   {
     "reported": "10/8/2026",
@@ -1243,15 +1279,6 @@
   },
   {
     "reported": "10/6/2026",
-    "start": "10/1/2026 19:56",
-    "end": "10/1/2026 19:57",
-    "location": "Syringa",
-    "case_number": "614917",
-    "nature": "Theft",
-    "disposition": "Open"
-  },
-  {
-    "reported": "10/6/2026",
     "start": "10/3/2026 15:41",
     "end": "10/3/2026 15:41",
     "location": "Beacon & Oakland",
@@ -1260,30 +1287,21 @@
     "disposition": "Closed by Citation"
   },
   {
+    "reported": "10/6/2026",
+    "start": "10/1/2026 19:56",
+    "end": "10/1/2026 19:57",
+    "location": "Syringa",
+    "case_number": "614917",
+    "nature": "Theft",
+    "disposition": "Inactive"
+  },
+  {
     "reported": "10/5/2026",
     "start": "10/3/2026 19:30",
     "end": "10/3/2026 19:30",
     "location": "Stadium",
     "case_number": "N/A",
     "nature": "Theft",
-    "disposition": "Inactive"
-  },
-  {
-    "reported": "10/5/2026",
-    "start": "9/27/2026 1:00",
-    "end": "9/27/2026 10:00",
-    "location": "Towers",
-    "case_number": "614751",
-    "nature": "Theft",
-    "disposition": "Open"
-  },
-  {
-    "reported": "10/5/2026",
-    "start": "10/2/2026 0:00",
-    "end": "10/2/2026 0:00",
-    "location": "Administration",
-    "case_number": "614688",
-    "nature": "Threats",
     "disposition": "Inactive"
   },
   {
@@ -1297,38 +1315,11 @@
   },
   {
     "reported": "10/5/2026",
-    "start": "10/1/2026 23:00",
-    "end": "10/1/2026 23:00",
-    "location": "Beacon/Manitou",
-    "case_number": "614668",
-    "nature": "Alcohol Violation- Under 21/R&O LE/Public Urination/Tobacco- E Cigarette",
-    "disposition": "Closed by Arrest,Closed by Citation"
-  },
-  {
-    "reported": "10/5/2026",
-    "start": "10/2/2026 22:12",
-    "end": "10/2/2026 22:12",
-    "location": "800 Blk Main",
-    "case_number": "614716",
-    "nature": "Reckless driving",
-    "disposition": "Closed by Citation"
-  },
-  {
-    "reported": "10/5/2026",
     "start": "10/3/2026 1:25",
     "end": "10/3/2026 1:25",
     "location": "Myrtle/Capitol",
     "case_number": "614725",
     "nature": "Hit and Run",
-    "disposition": "Open"
-  },
-  {
-    "reported": "10/5/2026",
-    "start": "9/29/2026 20:15",
-    "end": "9/29/2026 20:16",
-    "location": "Main/8",
-    "case_number": "614522",
-    "nature": "Malicious Injury to Property by Vandalism",
     "disposition": "Open"
   },
   {
@@ -1396,21 +1387,66 @@
   },
   {
     "reported": "10/5/2026",
-    "start": "9/28/2026 15:30",
-    "end": "9/28/2026 16:00",
-    "location": "Beacon/Oakland",
-    "case_number": "614801",
-    "nature": "Hit and Run",
-    "disposition": "Open"
-  },
-  {
-    "reported": "10/5/2026",
     "start": "8/24/2026 0:00",
     "end": "8/30/2026 0:00",
     "location": "Buster’s Kitchen",
     "case_number": "N/A",
     "nature": "Stalking",
     "disposition": "Closed by Referral"
+  },
+  {
+    "reported": "10/5/2026",
+    "start": "9/28/2026 15:30",
+    "end": "9/28/2026 16:00",
+    "location": "Beacon/Oakland",
+    "case_number": "614801",
+    "nature": "Hit and Run",
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "10/5/2026",
+    "start": "9/27/2026 1:00",
+    "end": "9/27/2026 10:00",
+    "location": "Towers",
+    "case_number": "614751",
+    "nature": "Theft",
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "10/5/2026",
+    "start": "10/2/2026 22:12",
+    "end": "10/2/2026 22:12",
+    "location": "800 Blk Main",
+    "case_number": "614716",
+    "nature": "Reckless driving",
+    "disposition": "Closed by Citation"
+  },
+  {
+    "reported": "10/5/2026",
+    "start": "10/1/2026 23:00",
+    "end": "10/1/2026 23:00",
+    "location": "Beacon/Manitou",
+    "case_number": "614668",
+    "nature": "Alcohol Violation- Under 21/R&O LE/Public Urination/Tobacco- E Cigarette",
+    "disposition": "Closed by Arrest"
+  },
+  {
+    "reported": "10/5/2026",
+    "start": "10/2/2026 0:00",
+    "end": "10/2/2026 0:00",
+    "location": "Administration",
+    "case_number": "614688",
+    "nature": "Threats",
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "10/5/2026",
+    "start": "9/29/2026 20:15",
+    "end": "9/29/2026 20:16",
+    "location": "Main/8",
+    "case_number": "614522",
+    "nature": "Malicious Injury to Property by Vandalism",
+    "disposition": "Inactive"
   },
   {
     "reported": "10/3/2026",
@@ -1432,20 +1468,29 @@
   },
   {
     "reported": "10/2/2026",
-    "start": "10/1/2026 6:30",
-    "end": "10/1/2026 16:35",
-    "location": "Bleymaier",
-    "case_number": "614692",
-    "nature": "Theft",
-    "disposition": "Open"
-  },
-  {
-    "reported": "10/2/2026",
     "start": "10/2/2026 12:30",
     "end": "10/2/2026 13:30",
     "location": "Varsity Center",
     "case_number": "614695",
     "nature": "Theft",
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "10/2/2026",
+    "start": "10/1/2026 6:30",
+    "end": "10/1/2026 16:35",
+    "location": "Bleymaier",
+    "case_number": "614692",
+    "nature": "Theft",
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "9/30/2026",
+    "start": "8/24/2026 17:30",
+    "end": "8/24/2026 17:45",
+    "location": "Sawtooth Hall",
+    "case_number": "614589",
+    "nature": "Rape",
     "disposition": "Inactive"
   },
   {
@@ -1455,88 +1500,7 @@
     "location": "Morrison Hall",
     "case_number": "614503",
     "nature": "Threat",
-    "disposition": "Open"
-  },
-  {
-    "reported": "9/30/2026",
-    "start": "8/24/2026 17:30",
-    "end": "8/24/2026 17:45",
-    "location": "Sawtooth Hall",
-    "case_number": "614589",
-    "nature": "Rape",
-    "disposition": "Open"
-  },
-  {
-    "reported": "9/28/2026",
-    "start": "9/25/2026 11:30",
-    "end": "9/25/2026 13:30",
-    "location": "1404 Bronco",
-    "case_number": "614277",
-    "nature": "Injury to Child",
-    "disposition": "Closed by Citation"
-  },
-  {
-    "reported": "9/28/2026",
-    "start": "9/27/2026 1:00",
-    "end": "9/27/2026 1:00",
-    "location": "0.6 SE Greenbelt",
-    "case_number": "614363",
-    "nature": "Possession of Marijuana, Possession of Marijuana",
-    "disposition": "Closed by Citation"
-  },
-  {
-    "reported": "9/28/2026",
-    "start": "9/26/2026 21:20",
-    "end": "9/26/2026 21:20",
-    "location": "Lincoln/Beacon",
-    "case_number": "614355",
-    "nature": "Probation Violation/Provided False Information to LE/Open Container of Alcohol/Possession of Marijuana/Possession of Paraphernalia/Possession of Methamphetamine/Driving w/o Privileges",
-    "disposition": "Closed by Arrest"
-  },
-  {
-    "reported": "9/28/2026",
-    "start": "9/20/2026 20:14",
-    "end": "9/22/2026 18:46",
-    "location": "Lincoln Garage",
-    "case_number": "614159",
-    "nature": "Theft",
-    "disposition": "Open"
-  },
-  {
-    "reported": "9/28/2026",
-    "start": "9/25/2026 20:00",
-    "end": "9/25/2026 20:15",
-    "location": "Myrtle/Capitol",
-    "case_number": "614337",
-    "nature": "Hit and Run",
-    "disposition": "Open"
-  },
-  {
-    "reported": "9/28/2026",
-    "start": "9/24/2026 21:30",
-    "end": "9/25/2026 2:30",
-    "location": "9/Front",
-    "case_number": "614252",
-    "nature": "DUI",
-    "disposition": "Closed by Arrest"
-  },
-  {
-    "reported": "9/28/2026",
-    "start": "9/23/2026 18:08",
-    "end": "9/23/2026 18:08",
-    "location": "777 Main",
-    "case_number": "614173",
-    "nature": "Battery",
-    "disposition": "Open"
-  },
-  {
-    "reported": "9/28/2026",
-    "start": "9/27/2026 0:27",
-    "end": "9/27/2026 0:27",
-    "location": "Capitol/Main",
-    "case_number": "614361",
-    "nature": "Resist and Obstruct LE/Pedestrian Crossing- Jaywalking",
-    "disposition": "Closed by Arrest,Closed by Citation"
+    "disposition": "Inactive"
   },
   {
     "reported": "9/28/2026",
@@ -1555,6 +1519,78 @@
     "case_number": "613919",
     "nature": "Aggravated Assault",
     "disposition": "Open"
+  },
+  {
+    "reported": "9/28/2026",
+    "start": "9/27/2026 1:00",
+    "end": "9/27/2026 1:00",
+    "location": "0.6 SE Greenbelt",
+    "case_number": "614363",
+    "nature": "Possession of Marijuana",
+    "disposition": "Closed by Citation"
+  },
+  {
+    "reported": "9/28/2026",
+    "start": "9/26/2026 21:20",
+    "end": "9/26/2026 21:20",
+    "location": "Lincoln/Beacon",
+    "case_number": "614355",
+    "nature": "Probation Violation/Provided False Information/Alcohol Violation/Drug Law Violations/DWP",
+    "disposition": "Closed by Arrest"
+  },
+  {
+    "reported": "9/28/2026",
+    "start": "9/25/2026 11:30",
+    "end": "9/25/2026 13:30",
+    "location": "1404 Bronco",
+    "case_number": "614277",
+    "nature": "Injury to Child",
+    "disposition": "Closed by Citation"
+  },
+  {
+    "reported": "9/28/2026",
+    "start": "9/25/2026 20:00",
+    "end": "9/25/2026 20:15",
+    "location": "Myrtle/Capitol",
+    "case_number": "614337",
+    "nature": "Hit and Run",
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "9/28/2026",
+    "start": "9/20/2026 20:14",
+    "end": "9/22/2026 18:46",
+    "location": "Lincoln Garage",
+    "case_number": "614159",
+    "nature": "Theft from Motor Vehicle",
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "9/28/2026",
+    "start": "9/23/2026 18:08",
+    "end": "9/23/2026 18:08",
+    "location": "777 Main",
+    "case_number": "614173",
+    "nature": "Battery",
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "9/28/2026",
+    "start": "9/24/2026 21:30",
+    "end": "9/25/2026 2:30",
+    "location": "9/Front",
+    "case_number": "614252",
+    "nature": "DUI",
+    "disposition": "Closed by Arrest"
+  },
+  {
+    "reported": "9/28/2026",
+    "start": "9/27/2026 0:27",
+    "end": "9/27/2026 0:27",
+    "location": "Capitol/Main",
+    "case_number": "614361",
+    "nature": "Resist and Obstruct LE/Pedestrian Crossing- Jaywalking",
+    "disposition": "Closed by Arrest"
   },
   {
     "reported": "9/27/2026",
@@ -1635,7 +1671,7 @@
     "location": "Lincoln Garage",
     "case_number": "614121",
     "nature": "Hit and Run",
-    "disposition": "Open"
+    "disposition": "Inactive"
   },
   {
     "reported": "9/21/2026",
