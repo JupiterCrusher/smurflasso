@@ -1,5 +1,32 @@
 [
   {
+    "reported": "12/3/2026",
+    "start": "12/3/2026 7:45",
+    "end": "12/3/2026 10:45",
+    "location": "Morrison Center",
+    "case_number": "617984",
+    "nature": "Bomb Threat",
+    "disposition": "Open"
+  },
+  {
+    "reported": "12/2/2026",
+    "start": "12/2/2026 23:00",
+    "end": "12/2/2026 23:55",
+    "location": "Syringa Hall",
+    "case_number": "617975",
+    "nature": "Extortion",
+    "disposition": "Open"
+  },
+  {
+    "reported": "12/2/2026",
+    "start": "12/1/2026 7:22",
+    "end": "12/1/2026 17:30",
+    "location": "CAMPUS",
+    "case_number": "617953",
+    "nature": "Telecommunications Harassment",
+    "disposition": "Open"
+  },
+  {
     "reported": "12/1/2026",
     "start": "11/21/2026 5:45",
     "end": "11/21/2026 5:45",
