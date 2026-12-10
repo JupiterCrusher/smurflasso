@@ -1,5 +1,77 @@
 [
   {
+    "reported": "12/8/2026",
+    "start": "11/27/2026 23:00",
+    "end": "11/28/2026 0:01",
+    "location": "Capitol/Main",
+    "case_number": "617847",
+    "nature": "Battery",
+    "disposition": "Open"
+  },
+  {
+    "reported": "12/6/2026",
+    "start": "12/6/2026 12:20",
+    "end": "12/6/2026 12:20",
+    "location": "Syringa",
+    "case_number": "N/A",
+    "nature": "Vandalism by Graffiti",
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "12/6/2026",
+    "start": "12/6/2026 15:17",
+    "end": "12/6/2026 15:17",
+    "location": "Stadium",
+    "case_number": "N/A",
+    "nature": "Threat",
+    "disposition": "Open"
+  },
+  {
+    "reported": "12/5/2026",
+    "start": "12/5/2026 1:30",
+    "end": "12/5/2026 1:59",
+    "location": "Syringa Hall",
+    "case_number": "N/A",
+    "nature": "Alcohol Violation",
+    "disposition": "Closed by Referral"
+  },
+  {
+    "reported": "12/4/2026",
+    "start": "12/4/2026 23:50",
+    "end": "12/5/2026 0:14",
+    "location": "Syringa Hall",
+    "case_number": "N/A",
+    "nature": "Alcohol Violation",
+    "disposition": "Closed by Referral"
+  },
+  {
+    "reported": "12/4/2026",
+    "start": "12/4/2026 19:19",
+    "end": "12/4/2026 19:19",
+    "location": "Albertsons Stadium",
+    "case_number": "N/A",
+    "nature": "Battery",
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "12/4/2026",
+    "start": "12/4/2026 16:59",
+    "end": "12/4/2026 16:59",
+    "location": "Martha/Chrisway",
+    "case_number": "N/A",
+    "nature": "Alcohol Violations x2",
+    "disposition": "Closed by Citation"
+  },
+  {
+    "reported": "12/4/2026",
+    "start": "12/1/2026 0:00",
+    "end": "12/2/2026 0:00",
+    "location": "Chaffee",
+    "case_number": "618066",
+    "nature": "Sexual Assault",
+    "disposition": "Open"
+  },
+  {
     "reported": "12/3/2026",
     "start": "12/3/2026 7:45",
     "end": "12/3/2026 10:45",
@@ -126,13 +198,22 @@
     "disposition": "Inactive"
   },
   {
+    "reported": "11/20/2026",
+    "start": "11/20/2026 19:38",
+    "end": "11/20/2026 19:38",
+    "location": "Syringa Hall",
+    "case_number": "N/A",
+    "nature": "Intimidation",
+    "disposition": "Inactive"
+  },
+  {
     "reported": "11/19/2026",
     "start": "11/19/2026 23:15",
     "end": "11/19/2026 0:00",
     "location": "Chaffee Hall",
     "case_number": "N/A",
     "nature": "Alcohol Violation",
-    "disposition": "Closed"
+    "disposition": "Inactive"
   },
   {
     "reported": "11/18/2026",
@@ -366,7 +447,7 @@
     "location": "Capitol/Main",
     "case_number": "616590",
     "nature": "Theft",
-    "disposition": "Open"
+    "disposition": "Inactive"
   },
   {
     "reported": "11/5/2026",
@@ -379,8 +460,8 @@
   },
   {
     "reported": "11/4/2026",
-    "start": "11/4/2026 5:01",
-    "end": "11/4/2026 5:36",
+    "start": "11/4/2026 3:00",
+    "end": "11/4/2026 5:00",
     "location": "Chaffee Hall",
     "case_number": "616572",
     "nature": "Extortion",
@@ -586,15 +667,6 @@
   },
   {
     "reported": "11/2/2026",
-    "start": "11/2/2026 1:23",
-    "end": "11/2/2026 1:30",
-    "location": "University/Juanita",
-    "case_number": "616460",
-    "nature": "Malicious injury to property",
-    "disposition": "Open"
-  },
-  {
-    "reported": "11/2/2026",
     "start": "10/21/2026 8:48",
     "end": "10/21/2026 8:48",
     "location": "Clearwater Suites",
@@ -738,13 +810,13 @@
     "disposition": "Closed by Referral"
   },
   {
-    "reported": "11/1/2026",
-    "start": "10/31/2026 20:12",
-    "end": "10/31/2026 20:12",
-    "location": "University/Broadway",
-    "case_number": "616391",
-    "nature": "Domestic Violence",
-    "disposition": "Open"
+    "reported": "11/2/2026",
+    "start": "11/2/2026 1:23",
+    "end": "11/2/2026 1:30",
+    "location": "University/Juanita",
+    "case_number": "616460",
+    "nature": "Malicious Injury to Property",
+    "disposition": "Inactive"
   },
   {
     "reported": "11/1/2026",
@@ -753,7 +825,16 @@
     "location": "Syringa Hall",
     "case_number": "616459",
     "nature": "Theft",
-    "disposition": "Open"
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "11/1/2026",
+    "start": "10/31/2026 20:12",
+    "end": "10/31/2026 20:12",
+    "location": "University/Broadway",
+    "case_number": "616391",
+    "nature": "Domestic Battery",
+    "disposition": "Inactive"
   },
   {
     "reported": "10/31/2026",
@@ -812,11 +893,11 @@
   {
     "reported": "10/28/2026",
     "start": "10/27/2026 9:00",
-    "end": "10/27/2026 15:00",
+    "end": "10/27/2026 17:30",
     "location": "Lincoln Garage",
     "case_number": "616218",
     "nature": "Hit and Run",
-    "disposition": "Open"
+    "disposition": "Inactive"
   },
   {
     "reported": "10/27/2026",
@@ -838,15 +919,6 @@
   },
   {
     "reported": "10/26/2026",
-    "start": "10/19/2026 11:45",
-    "end": "10/19/2026 19:20",
-    "location": "ILC",
-    "case_number": "615746",
-    "nature": "Theft",
-    "disposition": "Closed by Referral"
-  },
-  {
-    "reported": "10/26/2026",
     "start": "10/25/2026 18:30",
     "end": "10/26/2026 18:30",
     "location": "Lincoln garage 5th floor parking area",
@@ -856,20 +928,29 @@
   },
   {
     "reported": "10/26/2026",
-    "start": "10/26/2026 13:49",
-    "end": "10/26/2026 13:49",
-    "location": "Keiser",
-    "case_number": "616069",
-    "nature": "Telephone Harassment",
-    "disposition": "Open"
-  },
-  {
-    "reported": "10/26/2026",
     "start": "10/24/2026 22:18",
     "end": "10/26/2026 2:31",
     "location": "Honors & Sawtooth",
     "case_number": "616034",
     "nature": "Vandalism",
+    "disposition": "Inactive"
+  },
+  {
+    "reported": "10/26/2026",
+    "start": "10/19/2026 11:45",
+    "end": "10/19/2026 19:20",
+    "location": "ILC",
+    "case_number": "615746",
+    "nature": "Scooter Theft",
+    "disposition": "Closed by Referral"
+  },
+  {
+    "reported": "10/26/2026",
+    "start": "10/26/2026 13:49",
+    "end": "10/26/2026 13:49",
+    "location": "Keiser",
+    "case_number": "616069",
+    "nature": "Telephone Harassment",
     "disposition": "Inactive"
   },
   {
@@ -892,21 +973,21 @@
   },
   {
     "reported": "10/23/2026",
-    "start": "10/23/2026 0:00",
-    "end": "10/23/2026 12:30",
-    "location": "Multipurpose Classroom Building",
-    "case_number": "616003",
-    "nature": "Malicious Injury To Propety",
-    "disposition": "Inactive"
-  },
-  {
-    "reported": "10/23/2026",
     "start": "10/23/2026 21:00",
     "end": "10/23/2026 22:22",
     "location": "Chaffee Hall",
     "case_number": "N/A",
     "nature": "Alcohol Violation",
     "disposition": "Closed by Referral"
+  },
+  {
+    "reported": "10/23/2026",
+    "start": "10/23/2026 0:00",
+    "end": "10/23/2026 12:30",
+    "location": "Multipurpose Classroom Building",
+    "case_number": "616003",
+    "nature": "Malicious Injury to Property",
+    "disposition": "Inactive"
   },
   {
     "reported": "10/22/2026",
