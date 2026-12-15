@@ -1,5 +1,68 @@
 [
   {
+    "reported": "12/13/2026",
+    "start": "12/5/2026 2:10",
+    "end": "12/5/2026 2:11",
+    "location": "Capitol/Main",
+    "case_number": "618086",
+    "nature": "Disturbing the Peace/Possession of Controlled Substance, Disturbing the Peace",
+    "disposition": "Closed by Arrest"
+  },
+  {
+    "reported": "12/13/2026",
+    "start": "12/5/2026 0:01",
+    "end": "12/5/2026 0:01",
+    "location": "Capitol/Main",
+    "case_number": "618083",
+    "nature": "Driving without Privileges/ DUI",
+    "disposition": "Closed by Arrest"
+  },
+  {
+    "reported": "12/13/2026",
+    "start": "12/4/2026 22:10",
+    "end": "12/4/2026 22:10",
+    "location": "Lusk/Royal",
+    "case_number": "618079",
+    "nature": "Hit and Run",
+    "disposition": "Open"
+  },
+  {
+    "reported": "12/13/2026",
+    "start": "12/13/2026 4:53",
+    "end": "12/13/2026 5:19",
+    "location": "Jade",
+    "case_number": "N/A",
+    "nature": "Alcohol Violations",
+    "disposition": "Closed by Referral"
+  },
+  {
+    "reported": "12/11/2026",
+    "start": "12/11/2026 23:30",
+    "end": "12/11/2026 23:51",
+    "location": "Towers Hall",
+    "case_number": "N/A",
+    "nature": "Alcohol Violation",
+    "disposition": "Closed by Referral"
+  },
+  {
+    "reported": "12/10/2026",
+    "start": "12/6/2026 8:22",
+    "end": "12/6/2026 8:23",
+    "location": "Theater Ln.",
+    "case_number": "N/A",
+    "nature": "UNK",
+    "disposition": "Open"
+  },
+  {
+    "reported": "12/9/2026",
+    "start": "12/9/2026 16:30",
+    "end": "12/9/2026 17:00",
+    "location": "Honors/Sawtooth bike racks",
+    "case_number": "618298",
+    "nature": "Theft E-Scooter",
+    "disposition": "Inactive"
+  },
+  {
     "reported": "12/8/2026",
     "start": "11/27/2026 23:00",
     "end": "11/28/2026 0:01",
