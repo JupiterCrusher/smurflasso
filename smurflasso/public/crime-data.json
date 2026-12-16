@@ -1,5 +1,68 @@
 [
   {
+    "reported": "12/15/2026",
+    "start": "12/9/2026 19:10",
+    "end": "12/9/2026 19:10",
+    "location": "Capitol/Myrtle",
+    "case_number": "618305",
+    "nature": "Possession of Controlled Substance-Marijuana",
+    "disposition": "Closed by Citation"
+  },
+  {
+    "reported": "12/15/2026",
+    "start": "12/12/2026 20:40",
+    "end": "12/12/2026 20:40",
+    "location": "Royal/Lusk",
+    "case_number": "618450",
+    "nature": "Hit and Run/Possession of Controlled Substance-Marijuana/Battery on LE/DUI",
+    "disposition": "Closed by Arrest"
+  },
+  {
+    "reported": "12/15/2026",
+    "start": "12/15/2026 2:27",
+    "end": "12/15/2026 3:05",
+    "location": "Chaffee",
+    "case_number": "N/A",
+    "nature": "Narcotic Violations",
+    "disposition": "Closed by Referral"
+  },
+  {
+    "reported": "12/14/2026",
+    "start": "12/6/2026 3:46",
+    "end": "12/6/2026 3:46",
+    "location": "Towers Hall",
+    "case_number": "N/A",
+    "nature": "Alcohol Violation",
+    "disposition": "Closed by Referral"
+  },
+  {
+    "reported": "12/14/2026",
+    "start": "12/11/2026 0:06",
+    "end": "12/11/2026 0:06",
+    "location": "Towers Hall",
+    "case_number": "N/A",
+    "nature": "Drug Violation",
+    "disposition": "CSA Report Only"
+  },
+  {
+    "reported": "12/14/2026",
+    "start": "12/12/2026 22:20",
+    "end": "12/12/2026 22:20",
+    "location": "Brady Garage",
+    "case_number": "N/A",
+    "nature": "Alcohol Violation",
+    "disposition": "Closed by Referral"
+  },
+  {
+    "reported": "12/14/2026",
+    "start": "12/9/2026 21:00",
+    "end": "12/9/2026 21:00",
+    "location": "Honors College/Sawtooth Hall",
+    "case_number": "N/A",
+    "nature": "Intimidation/Threat",
+    "disposition": "Closed by Referral"
+  },
+  {
     "reported": "12/13/2026",
     "start": "12/5/2026 2:10",
     "end": "12/5/2026 2:11",
@@ -50,7 +113,7 @@
     "end": "12/6/2026 8:23",
     "location": "Theater Ln.",
     "case_number": "N/A",
-    "nature": "UNK",
+    "nature": "Hit and Run",
     "disposition": "Open"
   },
   {
