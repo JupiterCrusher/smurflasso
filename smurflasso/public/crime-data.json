@@ -27,6 +27,24 @@
     "disposition": "Closed by Referral"
   },
   {
+    "reported": "12/15/2026",
+    "start": "12/5/2026 23:00",
+    "end": "12/5/2026 23:00",
+    "location": "Beacon/Boise",
+    "case_number": "N/A",
+    "nature": "Intimidation",
+    "disposition": "CSA Report Only"
+  },
+  {
+    "reported": "12/15/2026",
+    "start": "12/15/2026 17:50",
+    "end": "12/15/2026 17:56",
+    "location": "Bronco Gym",
+    "case_number": "618561",
+    "nature": "Road Rage",
+    "disposition": "Closed by Arrest"
+  },
+  {
     "reported": "12/14/2026",
     "start": "12/6/2026 3:46",
     "end": "12/6/2026 3:46",
@@ -135,15 +153,6 @@
     "disposition": "Open"
   },
   {
-    "reported": "12/8/2026",
-    "start": "12/5/2026 2:13",
-    "end": "12/5/2026 2:16",
-    "location": "Capitol/Main",
-    "case_number": "618086",
-    "nature": "Disturbing the Peace",
-    "disposition": "Closed by Arrest"
-  },
-  {
     "reported": "12/6/2026",
     "start": "12/6/2026 12:20",
     "end": "12/6/2026 12:20",
@@ -208,12 +217,12 @@
   },
   {
     "reported": "12/4/2026",
-    "start": "12/1/2026 0:00",
-    "end": "12/2/2026 0:00",
+    "start": "12/1/2026 21:00",
+    "end": "12/1/2026 23:30",
     "location": "Chaffee",
     "case_number": "618066",
     "nature": "Sexual Assault",
-    "disposition": "Open"
+    "disposition": "Unfounded"
   },
   {
     "reported": "12/3/2026",
@@ -523,15 +532,6 @@
   },
   {
     "reported": "11/10/2026",
-    "start": "11/9/2026 22:05",
-    "end": "11/9/2026 22:05",
-    "location": "Syringa Hall",
-    "case_number": "N/A",
-    "nature": "Hazing",
-    "disposition": "Closed by Referral"
-  },
-  {
-    "reported": "11/10/2026",
     "start": "11/8/2026 17:00",
     "end": "11/8/2026 19:00",
     "location": "Village Apts",
@@ -547,6 +547,15 @@
     "case_number": "616901",
     "nature": "Hit and Run",
     "disposition": "Inactive"
+  },
+  {
+    "reported": "11/10/2026",
+    "start": "11/9/2026 22:05",
+    "end": "11/9/2026 22:05",
+    "location": "Syringa Hall",
+    "case_number": "N/A",
+    "nature": "Hazing",
+    "disposition": "Closed by Referral"
   },
   {
     "reported": "11/9/2026",
